@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join our Discord</title>
+<meta name="description" content="Join our community on Discord.">
+<meta property="og:title" content="Join our Discord">
+<meta property="og:description" content="Join our community on Discord.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#5865f2">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #1e1f22;
+    --card: #2b2d31;
+    --text: #f2f3f5;
+    --muted: #b5bac1;
+    --blurple: #5865f2;
+    --blurple-hover: #4752c4;
+    --green: #23a55a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    padding: 32px 16px;
+    background: radial-gradient(ellipse at top, #2b2f66 0%, var(--bg) 65%) fixed;
+    color: var(--text);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main {
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+  }
+  h1 { margin: 0; font-size: 2.25rem; line-height: 1.2; }
+  .sub { margin: 6px 0 0; color: var(--muted); }
+  .online {
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font-size: .95rem;
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 0 3px rgb(35 165 90 / .25);
+  }
+  .join {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 8px;
+    background: var(--blurple);
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.05rem;
+    text-decoration: none;
+    transition: background-color .15s;
+  }
+  .join:hover { background: var(--blurple-hover); }
+  .join:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .join svg { width: 24px; height: 24px; flex: none; }
+  [hidden] { display: none !important; }
+  iframe {
+    display: block;
+    width: 100%;
+    height: 500px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--card);
+  }
+  a { color: #00a8fc; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="name">Our Discord</h1>
+    <p class="sub">Come hang out with us on Discord.</p>
+  </header>
+
+  <p class="online" id="online" hidden>
+    <span class="dot" aria-hidden="true"></span><span id="online-count"></span>
+  </p>
+
+  <a class="join" id="join" hidden>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z"/></svg>
+    Join the Discord
+  </a>
+
+  <iframe id="widget" title="Discord server widget"
+          sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+
+  <noscript><p>This page needs JavaScript to show the Discord widget.</p></noscript>
+</main>
+
+<script>
+  // ---- Settings -------------------------------------------------------------
+  // The server's ID (Discord: Server Settings -> Widget -> "Server ID").
+  const GUILD_ID = "706151776247873636";
+  // Optional permanent invite link, e.g. "https://discord.gg/abc123".
+  // Leave empty to use the invite of the widget's "Invite Channel" instead.
+  const INVITE_URL = "https://discord.gg/x7YSPuDdeu";
+  // ---------------------------------------------------------------------------
+
+  document.getElementById("widget").src =
+    "https://discord.com/widget?id=" + encodeURIComponent(GUILD_ID) + "&theme=dark";
+
+  function showJoin(url) {
+    const join = document.getElementById("join");
+    join.href = url;
+    join.hidden = false;
+  }
+
+  if (INVITE_URL) showJoin(INVITE_URL);
+
+  fetch("https://discord.com/api/guilds/" + encodeURIComponent(GUILD_ID) + "/widget.json")
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))))
+    .then((data) => {
+      if (data.name) {
+        document.getElementById("name").textContent = data.name;
+        document.title = "Join " + data.name + " on Discord";
+      }
+      if (!INVITE_URL && data.instant_invite) showJoin(data.instant_invite);
+      if (typeof data.presence_count === "number") {
+        document.getElementById("online-count").textContent =
+          data.presence_count.toLocaleString() + " online now";
+        document.getElementById("online").hidden = false;
+      }
+    })
+    .catch((err) => console.warn("Discord widget data unavailable:", err));
+</script>
+</body>
+</html>
